@@ -11,3 +11,5 @@ The bead-based Normalizer for mass cytometry data is distributed as a standalone
 The Normalizer is available here: [https://github.com/nolanlab/bead-normalization/releases]
 
 Simply download and unzip the version corresponding to your operating system. 
+
+You are now ready to [[Normalizing FCS Files normalize FCS files]].
