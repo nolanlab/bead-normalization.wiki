@@ -12,4 +12,4 @@ The Normalizer is available here: [https://github.com/nolanlab/bead-normalizatio
 
 Simply download and unzip the version corresponding to your operating system. 
 
-You are now ready to [[Normalizing FCS Files normalize FCS files]].
+You are now ready to [[Normalizing FCS Files | normalize FCS files]].
