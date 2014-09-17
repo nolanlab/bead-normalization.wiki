@@ -1,8 +1,33 @@
-# Put the FCS files that you want to normalize in a folder that does not contain any other FCS files (other file types are okay).
-# Open the Normalizer. 
-# Select the folder containing the FCS that you want to normalize.
-# Select the set of masses that correspond to the beads you used. 
-# Adjust the bead gates for each file by dragging the corners of the boxes. If you cannot see clear bead populations in some of the channels, be generous with your gate on that channel, as only the events falling in the intersection of all the gates will get used. Optionally, to see which events are in the intersection of your gates, press the space bar. The selected events will become red. To move on to the next file, press Enter.
-# Respond to whether you want to go through the bead removal step. Either way, you should check your normalized files and consider doing a cleanup gate manually.
-# If you are removing beads, enter the number corresponding to the color you want to use as a cutoff.
-# After you have cycled through all the FCS files, a plot will appear that shows the bead levels before and after normalization. There is now a 'normed' folder that has been created inside your original folder which contains the normalized data. There is also a folder labeled 'beads.'
+Put the FCS files that you want to normalize in a folder that does not contain any other FCS files (other file types are okay).
+
+Open the Normalizer. 
+
+[[https://github.com/nolanlab/bead-normalization/raw/master/plots/open.png ]]
+
+Select the folder containing the FCS that you want to normalize.
+
+Select the set of masses that correspond to the beads you used. 
+
+Adjust the bead gates for each file by dragging the corners of the boxes. If you cannot see clear bead populations in some of the channels, be generous with your gate on that channel, as only the events falling in the intersection of all the gates will get used. 
+
+[[https://github.com/nolanlab/bead-normalization/raw/master/plots/gates.png]]
+
+Optionally, to see which events are in the intersection of your gates, press the space bar. The selected events will become red. 
+
+[[https://github.com/nolanlab/bead-normalization/raw/master/plots/gates_red.png]]
+
+To move on to the next file, press Enter.
+Respond to whether you want to go through the bead removal step. 
+
+[[https://github.com/nolanlab/bead-normalization/raw/master/plots/remove_dialog.png]]
+
+Either way, you should check your normalized files and consider doing a cleanup gate manually.
+If you are removing beads, enter the number corresponding to the color you want to use as a cutoff.
+
+[[https://github.com/nolanlab/bead-normalization/raw/master/plots/remove_color.png]]
+
+After you have cycled through all the FCS files, a plot will appear that shows the bead levels before and after normalization. 
+
+[[https://github.com/nolanlab/bead-normalization/raw/master/plots/beads_before_and_after.png]]
+
+There is now a 'normed' folder that has been created inside your original folder which contains the normalized data. There is also a folder labeled 'beads' which contains both files of the unnormalized beads and files of all the events that have been removed.
