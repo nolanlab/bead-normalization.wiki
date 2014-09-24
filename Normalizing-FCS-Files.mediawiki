@@ -6,9 +6,13 @@ Open the Normalizer.
 
 Select the folder containing the FCS files that you want to normalize.
 
-Select the set of masses that correspond to the beads you used. If you forgot to acquire data on one of the bead channels, or have any other problem with a particular channel, you may choose 'Custom' and then select the subset of the bead masses that you want to include.
+Select the set of masses that correspond to the beads you used. 
 
 [[https://github.com/nolanlab/bead-normalization/raw/master/plots/choose_masses.png ]]
+
+If you forgot to acquire data on one of the bead channels, or have any other problem with a particular channel, you may choose 'Custom' and then select the subset of the bead masses that you want to include.
+
+[[https://github.com/nolanlab/bead-normalization/raw/master/plots/custom_masses.png]]
 
 Adjust the bead gates for each file by dragging the corners of the boxes. If you cannot see clear bead populations in some of the channels, be generous with your gate on that channel, as only the events falling in the intersection of all the gates will get used. 
 
