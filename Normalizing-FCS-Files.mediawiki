@@ -24,6 +24,10 @@ Optionally, to see which events are in the intersection of your gates, press the
 
 To move on to the next file, press Enter.
 
+After you have gated the beads from all files, you will be asked whether you want to normalize to the median level of the current files, or to previously saved FCS files. Choosing the median of the current files will minimize the magnitude of the change of intensities due to normalization, which in turn minimizes normalization artifacts. However, it only allows you to compare intensities across those currently selected files. An example of when you might want to use previously saved FCS files is if you have already normalized most of the files in an experiment, but want to add more and have them normalized to the same level without having to normalize the original files again. To do this, you can select the '_beads.fcs' files that were output when you normalized the first batch, which will then normalize the second batch to the same level. Alternatively, you could also run some beads alone, and then normalize every file from your experiment to that beads-only file.
+
+[[https://github.com/nolanlab/bead-normalization/raw/master/plots/baseline.png]]
+
 Respond to whether you want to go through the bead removal step. 
 
 [[https://github.com/nolanlab/bead-normalization/raw/master/plots/remove_dialog.png]]
